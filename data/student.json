@@ -12,11 +12,11 @@
     "email": "egandmitruk@edu.hse.ru",
     "work1": {
       "title": "Контрольная работа 1",
-      "url": "file:///Users/egordmitruk/Downloads/site1/index.html"
+      "url": "https://estruy.github.io/work1/"
     },
     "work2": {
       "title": "Контрольная работа 2",
-      "url": "file:///Users/egordmitruk/Downloads/site2/index.html#top"
+      "url": "https://estruy.github.io/work2/"
     }
   },
   "head": {
