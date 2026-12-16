@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Меню — Кофейня «Зерно»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Шапка и навигация строятся в js/common.js -->
+  <header id="top"></header>
+
+  <main class="container">
+
+    <h1>Меню</h1>
+
+    <nav class="page-nav">
+      <a href="#list">Все напитки</a>
+      <a href="#how">Как заказать</a>
+      <a href="#top">К началу страницы</a>
+    </nav>
+
+    <section id="list">
+      <h2>Все напитки</h2>
+      <!-- Карточки создаёт js/menu.js из data/menu.json -->
+      <div class="cards" id="menu-list">Загрузка меню...</div>
+    </section>
+
+    <section id="how">
+      <h2>Как заказать</h2>
+      <p>Выберите напиток и перейдите на страницу <a href="order.html">«Заказ»</a>.</p>
+    </section>
+
+    <p class="to-top"><a href="#top">↑ К началу страницы</a></p>
+  </main>
+
+  <footer id="footer"></footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/menu.js" defer></script>
+</body>
+
+</html>

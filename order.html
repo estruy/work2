@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заказ — Кофейня «Зерно»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Шапка и навигация строятся в js/common.js -->
+  <header id="top"></header>
+
+  <main class="container">
+
+    <h1>Заказ напитка</h1>
+    <p>Форма отправляет данные на удалённый сервер (httpbin.org), ответ откроется в новой вкладке.</p>
+
+    <form class="form" action="https://httpbin.org/post" method="post" target="_blank">
+
+      <div class="form-row">
+        <label for="customer_name">Ваше имя</label>
+        <input type="text" id="customer_name" name="customer_name" value="Гость" required>
+      </div>
+
+      <div class="form-row">
+        <label for="drink">Напиток</label>
+        <!-- Варианты подставит js/order.js; здесь запасные на случай ошибки -->
+        <select id="drink" name="drink">
+          <option value="Эспрессо">Эспрессо — 150 ₽</option>
+          <option value="Капучино">Капучино — 220 ₽</option>
+          <option value="Латте">Латте — 240 ₽</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="quantity">Количество</label>
+        <input type="number" id="quantity" name="quantity" value="1" min="1" max="20" required>
+      </div>
+
+      <div class="form-row">
+        <label>Размер стакана</label>
+        <div class="radio-group">
+          <label><input type="radio" name="cup_size" value="S"> Малый</label>
+          <label><input type="radio" name="cup_size" value="M" checked> Средний</label>
+          <label><input type="radio" name="cup_size" value="L"> Большой</label>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Получение заказа</label>
+        <div class="radio-group">
+          <label><input type="radio" name="receive_method" value="pickup" checked> Самовывоз</label>
+          <label><input type="radio" name="receive_method" value="delivery"> Доставка</label>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="comment">Пожелания к заказу</label>
+        <input type="text" id="comment" name="comment" value="Без пожеланий">
+      </div>
+
+      <button class="btn" type="submit">Отправить заказ</button>
+    </form>
+  </main>
+
+  <footer id="footer"></footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/order.js" defer></script>
+</body>
+
+</html>

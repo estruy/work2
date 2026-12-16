@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О студенте и программе — Кофейня «Зерно»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Шапка и навигация строятся в js/common.js -->
+  <header id="top"></header>
+
+  <main class="container">
+
+    <h1>О студенте и образовательной программе</h1>
+
+    <nav class="page-nav">
+      <a href="#program">Программа</a>
+      <a href="#student">Студент</a>
+      <a href="#head">Руководитель</a>
+      <a href="#manager">Менеджер</a>
+      <a href="#top">К началу страницы</a>
+    </nav>
+
+    <!-- Содержимое блоков создаёт js/about.js из data/student.json -->
+    <section id="program">
+      <h2>Образовательная программа</h2>
+      <div id="program-box">Загрузка...</div>
+    </section>
+
+    <section id="student">
+      <h2>Студент</h2>
+      <div id="student-box"></div>
+    </section>
+
+    <section id="head">
+      <h2>Руководитель программы</h2>
+      <div id="head-box"></div>
+    </section>
+
+    <section id="manager">
+      <h2>Менеджер программы</h2>
+      <div id="manager-box"></div>
+    </section>
+
+    <p class="to-top"><a href="#top">↑ К началу страницы</a></p>
+  </main>
+
+  <footer id="footer"></footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/about.js" defer></script>
+</body>
+
+</html>

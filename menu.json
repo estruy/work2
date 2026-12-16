@@ -1,0 +1,58 @@
+[
+  {
+    "id": "espresso",
+    "name": "Эспрессо",
+    "description": "Крепкий кофе с плотной пенкой, 30 мл.",
+    "price": 150,
+    "image": "espresso.jpg"
+  },
+  {
+    "id": "americano",
+    "name": "Американо",
+    "description": "Эспрессо с горячей водой, мягкий вкус.",
+    "price": 170,
+    "image": "americano.jpg"
+  },
+  {
+    "id": "cappuccino",
+    "name": "Капучино",
+    "description": "Эспрессо, молоко и воздушная пенка.",
+    "price": 220,
+    "image": "cappuccino.jpg"
+  },
+  {
+    "id": "latte",
+    "name": "Латте",
+    "description": "Много молока и нежная молочная пена.",
+    "price": 240,
+    "image": "latte.jpg"
+  },
+  {
+    "id": "arabica",
+    "name": "Фильтр-кофе арабика",
+    "description": "Светлая обжарка, фруктовые ноты.",
+    "price": 200,
+    "image": "arabica.jpg"
+  },
+  {
+    "id": "robusta",
+    "name": "Крепкий робуста",
+    "description": "Плотное тело и лёгкая горчинка.",
+    "price": 190,
+    "image": "robusta.jpg"
+  },
+  {
+    "id": "beans",
+    "name": "Зёрна в пачке",
+    "description": "Свежеобжаренные зёрна, 250 г.",
+    "price": 650,
+    "image": "beans.jpg"
+  },
+  {
+    "id": "cezve",
+    "name": "Кофе в турке",
+    "description": "Готовится на песке, по-восточному.",
+    "price": 210,
+    "image": "cezve.jpg"
+  }
+]

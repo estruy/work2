@@ -1,0 +1,371 @@
+/* ==========================================================
+   Общие стили сайта «Кофейня «Зерно»»
+   Подход mobile-first: базовые стили для телефона,
+   дальше расширения через @media (min-width: ...)
+   ========================================================== */
+
+/* ---------- Переменные цветов и размеров ---------- */
+:root {
+  --brown: #6f4228;
+  --dark: #4a2b18;
+  --cream: #faf5ee;
+  --sand: #efe1cf;
+  --line: #d9c3a8;
+  --text: #2b1d14;
+  --radius: 10px;
+}
+
+/* ---------- Базовые настройки ---------- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  line-height: 1.55;
+  background: var(--cream);
+  color: var(--text);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--brown);
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+}
+
+h2 {
+  border-bottom: 2px solid var(--line);
+  padding-bottom: 6px;
+}
+
+/* Контейнер ограничивает ширину содержимого и центрирует его */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ---------- Шапка ---------- */
+.site-header {
+  background: var(--brown);
+  color: #fff;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.brand img {
+  width: 44px;
+  height: 44px;
+}
+
+/* Кнопка «бургер» видна только на узких экранах */
+.burger {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  font-size: 1.5rem;
+  padding: 2px 12px;
+  cursor: pointer;
+}
+
+/* ---------- Навигация ---------- */
+.site-nav {
+  display: none;               /* на телефоне скрыта, пока не нажат бургер */
+  flex-direction: column;
+  background: var(--dark);
+}
+
+.site-nav.open {
+  display: flex;
+}
+
+.site-nav a {
+  color: #f3e3d0;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+}
+
+.site-nav a:hover {
+  background: #8a5a3a;
+}
+
+/* Выделение текущей страницы */
+.site-nav a.active {
+  background: var(--cream);
+  color: var(--dark);
+  font-weight: bold;
+}
+
+/* ---------- Основное содержимое ---------- */
+main {
+  padding: 16px 0 30px;
+}
+
+section {
+  margin-bottom: 28px;
+  scroll-margin-top: 12px;      /* отступ при переходе по якорю */
+}
+
+.hero {
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.hero img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+/* Навигация внутри страницы (закладки) */
+.page-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: var(--sand);
+  padding: 10px;
+  border-radius: var(--radius);
+  margin: 14px 0 22px;
+}
+
+.page-nav a {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 4px 14px;
+  text-decoration: none;
+}
+
+.page-nav a:hover {
+  background: var(--brown);
+  color: #fff;
+}
+
+.to-top {
+  text-align: right;
+}
+
+/* ---------- Карточки меню (повторяющиеся блоки) ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;             /* телефон: одна колонка */
+  gap: 18px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 12px 14px 16px;
+}
+
+.card-body h3 {
+  margin: 0 0 6px;
+}
+
+.card-body p {
+  margin: 0 0 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: var(--brown);
+}
+
+/* ---------- Карточки людей (страница «О студенте») ---------- */
+.person {
+  display: flex;
+  flex-direction: column;                 /* телефон: фото над текстом */
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+
+.person img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.person h3 {
+  margin: 0 0 6px;
+}
+
+.person p {
+  margin: 4px 0;
+}
+
+.program {
+  background: var(--sand);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+/* ---------- Форма ---------- */
+.form {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  max-width: 640px;
+}
+
+.form-row {
+  margin-bottom: 14px;
+}
+
+.form-row > label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.form input[type="text"],
+.form input[type="number"],
+.form select {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.radio-group label {
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn {
+  background: var(--brown);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 11px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--dark);
+}
+
+.error {
+  background: #fde8e8;
+  border: 1px solid #e0a0a0;
+  border-radius: var(--radius);
+  padding: 12px;
+}
+
+/* ---------- Подвал ---------- */
+.site-footer {
+  text-align: center;
+  padding: 18px 16px;
+  color: #777;
+  border-top: 1px solid var(--line);
+}
+
+/* ==========================================================
+   ПЛАНШЕТ (от 700px)
+   ========================================================== */
+@media (min-width: 700px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);    /* две колонки */
+  }
+
+  .hero img {
+    height: 220px;
+  }
+
+  .person {
+    flex-direction: row;                      /* фото слева, текст справа */
+    text-align: left;
+  }
+}
+
+/* ==========================================================
+   ДЕСКТОП (от 1000px)
+   ========================================================== */
+@media (min-width: 1000px) {
+  /* бургер не нужен, меню всегда в строку */
+  .burger {
+    display: none;
+  }
+
+  .site-nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .site-nav a {
+    border-top: 0;
+  }
+
+  .cards {
+    grid-template-columns: repeat(4, 1fr);    /* четыре колонки */
+  }
+
+  .hero img {
+    height: 300px;
+  }
+}
